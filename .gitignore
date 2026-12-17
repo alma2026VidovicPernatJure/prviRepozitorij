@@ -1,2 +1,5 @@
 /.gesla
 /.gesla
+
+*.tmp
+*.key
